@@ -2,7 +2,7 @@
 
 Make console.log() messages colorful and contextual for faster debugging. Focus on the console.log messages that matter first.
 
-![html://bhriv.com/consoleclass/images/console-class-examples-all](html://bhriv.com/consoleclass/images/console-class-examples-all.png)
+![Examples All](http://bhriv.com/consoleclass/images/console-class-examples-all.png)
 
 **Usage:** Instead of using: `console.log('This is my message');` Use: `cc('This is my message','info');` where "_info_" is a bootstrap class, or custom style class.
 
